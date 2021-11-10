@@ -14,10 +14,12 @@
 2. **Add visuals** (graphics, screenshots, diagrams, schemes, etc.)
 
 3. **Write concisely** - if you can omit words or phrases without changing the meaning, do so.
-
-![This is a painting of people dancing](https://github.com/Flogerta91/user-assistance-flogerta/blob/main/Joanovitch_Paul_(1859%E2%80%931957)_The_Sword_Dance%2C_Private_Collection.jpg)
 | Command | Description |
 | --- | --- |
 | Good | To receive the newsletter, enter your name and e-mail address. |
 | Bad | If you want to receive the newsletter to keep you informed, enter your name and current e-mail address. If you are not interested in receiving it, do not enter your name and e-mail address. |
+
+![This is a painting of people dancing](https://github.com/Flogerta91/user-assistance-flogerta/blob/main/Joanovitch_Paul_(1859%E2%80%931957)_The_Sword_Dance%2C_Private_Collection.jpg)
+
+
 
