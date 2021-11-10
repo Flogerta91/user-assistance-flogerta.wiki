@@ -3,6 +3,11 @@
 # Style Guide
 ## Structure, Minimalism, Precision, Simplicity, Usability
 
+
+# Title of my document
+## Sub-title
+
+
 1. **Structure Well** - organize text in logical chunks
 > * Headings
 > * Paragraphs
@@ -24,4 +29,8 @@
 Should you have any question, write to my private email address: 
 [flogertadriza@gmail.com](mailto:flogertadriza@gmail.com)
 
+
+# Table of Contents
+1. [My Topic Title](#Title-of-my-document)
+2. [My Topic Subtitle](#my-topic-subtitle)
 
