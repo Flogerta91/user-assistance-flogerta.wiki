@@ -15,7 +15,7 @@
 
 3. **Write concisely** - if you can omit words or phrases without changing the meaning, do so.
 
-
+![This is a painting of people dancing](https://github.com/Flogerta91/user-assistance-flogerta/blob/main/Joanovitch_Paul_(1859%E2%80%931957)_The_Sword_Dance%2C_Private_Collection.jpg)
 | Command | Description |
 | --- | --- |
 | Good | To receive the newsletter, enter your name and e-mail address. |
