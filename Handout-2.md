@@ -21,5 +21,7 @@
 
 ![This is a painting of people dancing](https://github.com/Flogerta91/user-assistance-flogerta/blob/main/Joanovitch_Paul_(1859%E2%80%931957)_The_Sword_Dance%2C_Private_Collection.jpg)
 
+Should you have any question, write to my private email address: 
+[flogertadriza@gmail.com](mailto:flogertadriza@gmail.com)
 
 
